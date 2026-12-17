@@ -1,0 +1,1318 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Noolu Boutique – Ethnic Luxury | Handcrafted Indian Ethnic Wear</title>
+  <meta name="description"
+    content="Noolu Boutique – Ethnic Luxury offers curated handloom sarees, bridal lehengas, silk kurtas, kundan jewelry, and artisanal accessories crafted by master weavers across India." />
+
+  <!-- Google Fonts: Cormorant Garamond (Serif Headings/Logo) & Jost (Body/Nav/UI) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Jost:wght@300;400;500;600&display=swap"
+    rel="stylesheet" />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body class="has-animations">
+  <!-- ======================================================================
+       1. SITE HEADER & NAVIGATION
+       Brand name is easy to change via .brand__name and .brand__tagline.
+       ====================================================================== -->
+  <header class="site-header" id="site-header">
+    <div class="container site-header__top">
+      <!-- Left: Hamburger Menu Trigger -->
+      <div class="site-header__left">
+        <button type="button" class="icon-btn site-header__menu-btn" id="menu-toggle" aria-label="Open navigation menu"
+          aria-expanded="false" aria-controls="mobile-drawer">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"
+            stroke-linecap="round" aria-hidden="true">
+            <line x1="3" y1="6" x2="21" y2="6" />
+            <line x1="3" y1="12" x2="21" y2="12" />
+            <line x1="3" y1="18" x2="21" y2="18" />
+          </svg>
+        </button>
+      </div>
+
+      <!-- Center: Brand Logo with Gold Lotus/Crown Ornament -->
+      <a href="#top" class="brand" aria-label="Noolu Boutique Ethnic Luxury Home">
+        <svg class="brand__ornament" width="30" height="17" viewBox="0 0 36 20" fill="none" aria-hidden="true">
+          <path
+            d="M18 2C16.2 6.2 14.5 9.2 14.5 12.2C14.5 14.2 16.1 15.8 18 15.8C19.9 15.8 21.5 14.2 21.5 12.2C21.5 9.2 19.8 6.2 18 2Z"
+            stroke="#C6A15B" stroke-width="1.3" stroke-linejoin="round" />
+          <path d="M14.8 14.2C11.4 13.8 8.8 11.4 7.5 8.2C10.5 8.4 12.8 10.1 14.2 12.4" stroke="#C6A15B"
+            stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" />
+          <path d="M21.2 14.2C24.6 13.8 27.2 11.4 28.5 8.2C25.5 8.4 23.2 10.1 21.8 12.4" stroke="#C6A15B"
+            stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" />
+          <path d="M5 17.5H31" stroke="#C6A15B" stroke-width="1" stroke-linecap="round" />
+        </svg>
+        <span class="brand__name">Noolu Boutique</span>
+        <span class="brand__tagline">ETHNIC LUXURY</span>
+      </a>
+
+      <!-- Right: Search, Wishlist & Bag Actions -->
+      <div class="site-header__actions">
+        <button type="button" class="icon-btn" id="search-toggle" aria-label="Search boutique" aria-expanded="false"
+          aria-controls="header-search-bar">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"
+            stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="11" cy="11" r="7.5" />
+            <line x1="16.5" y1="16.5" x2="21" y2="21" />
+          </svg>
+        </button>
+
+        <a href="#collections" class="icon-btn" aria-label="Wishlist">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"
+            stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path
+              d="M12 20.4s-7.5-4.7-9.6-9.1C.8 7.9 2.9 4.5 6.4 4.5c2 0 3.7 1 4.6 2.5.9-1.5 2.6-2.5 4.6-2.5 3.5 0 5.6 3.4 4 6.8-2.1 4.4-7.6 9.1-7.6 9.1z" />
+          </svg>
+        </a>
+
+        <a href="#collections" class="icon-btn icon-btn--bag" id="bag-icon-link" aria-label="Shopping bag">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"
+            stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M6 8h12l1.2 12.5a1 1 0 0 1-1 1.1H5.8a1 1 0 0 1-1-1.1L6 8z" />
+            <path d="M9 8V6a3 3 0 0 1 6 0v2" />
+          </svg>
+          <span class="cart-badge" id="cart-count">2</span>
+        </a>
+      </div>
+    </div>
+
+    <!-- Expandable Search Bar -->
+    <div class="header-search" id="header-search-bar" hidden>
+      <div class="container header-search__inner">
+        <form class="header-search__form" role="search" onsubmit="return false;">
+          <label for="boutique-search" class="sr-only">Search sarees, lehengas, kurtas, and jewelry</label>
+          <input type="search" id="boutique-search" class="header-search__input"
+            placeholder="Search Kanjeevaram Sarees, Zari Lehengas, Kundan Sets, Silk Kurtas..." />
+          <button type="submit" class="btn btn--maroon header-search__submit">SEARCH</button>
+        </form>
+      </div>
+    </div>
+
+    <!-- Centered Horizontal Navigation -->
+    <nav class="site-nav" aria-label="Primary navigation">
+      <div class="container">
+        <ul class="site-nav__list">
+          <li class="site-nav__item"><a href="#top" class="site-nav__link site-nav__link--active"
+              aria-current="page">HOME</a></li>
+          <li class="site-nav__item"><a href="#collections" class="site-nav__link">COLLECTIONS</a></li>
+          <li class="site-nav__item"><a href="#collections" class="site-nav__link">SAREES</a></li>
+          <li class="site-nav__item"><a href="#collections" class="site-nav__link">LEHENGAS</a></li>
+          <li class="site-nav__item"><a href="#collections" class="site-nav__link">KURTAS</a></li>
+          <li class="site-nav__item"><a href="#jewelry" class="site-nav__link">JEWELRY</a></li>
+          <li class="site-nav__item"><a href="#style-it" class="site-nav__link">ACCESSORIES</a></li>
+          <li class="site-nav__item"><a href="#offers" class="site-nav__link">SALE</a></li>
+        </ul>
+      </div>
+    </nav>
+  </header>
+
+  <!-- Mobile Navigation Drawer -->
+  <div class="mobile-drawer" id="mobile-drawer" aria-hidden="true">
+    <div class="mobile-drawer__backdrop" id="drawer-backdrop"></div>
+    <nav class="mobile-drawer__panel" aria-label="Mobile navigation">
+      <div class="mobile-drawer__header">
+        <span class="mobile-drawer__title">NOOLU BOUTIQUE</span>
+        <button type="button" class="icon-btn" id="drawer-close" aria-label="Close navigation menu">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
+            stroke-linecap="round" aria-hidden="true">
+            <line x1="5" y1="5" x2="19" y2="19" />
+            <line x1="19" y1="5" x2="5" y2="19" />
+          </svg>
+        </button>
+      </div>
+      <ul class="mobile-drawer__list">
+        <li><a href="#top" class="mobile-drawer__link mobile-drawer__link--active">HOME</a></li>
+        <li><a href="#collections" class="mobile-drawer__link">COLLECTIONS</a></li>
+        <li><a href="#collections" class="mobile-drawer__link">SAREES</a></li>
+        <li><a href="#collections" class="mobile-drawer__link">LEHENGAS</a></li>
+        <li><a href="#collections" class="mobile-drawer__link">KURTAS</a></li>
+        <li><a href="#jewelry" class="mobile-drawer__link">JEWELRY</a></li>
+        <li><a href="#style-it" class="mobile-drawer__link">ACCESSORIES</a></li>
+        <li><a href="#offers" class="mobile-drawer__link">SALE</a></li>
+      </ul>
+      <div class="mobile-drawer__footer">
+        <p>Handwoven Craft · Pan-India Express Delivery</p>
+      </div>
+    </nav>
+  </div>
+
+  <!-- Live Toast Notification for Bag / Wishlist -->
+  <div class="boutique-toast" id="boutique-toast" role="status" aria-live="polite" aria-hidden="true"></div>
+
+  <!-- ======================================================================
+       MAIN CONTENT
+       ====================================================================== -->
+  <main id="top">
+    <!-- 2. HERO BANNER (Editorial Split with Mughal Arch Model Showcase) -->
+    <section class="hero" aria-label="Featured seasonal campaign">
+      <img src="https://images.pexels.com/photos/30376262/pexels-photo-30376262.jpeg?auto=compress&cs=tinysrgb&w=1600"
+        alt="" aria-hidden="true" class="hero__backdrop" />
+      <div class="hero__overlay" aria-hidden="true"></div>
+      <div class="container hero__inner">
+        <div class="hero__content">
+          <p class="hero__eyebrow hero-anim hero-anim--1">FESTIVE WEAVES · AUTUMN / WINTER</p>
+          <h1 class="hero__title hero-anim hero-anim--2">Timeless<br />Traditions</h1>
+          <p class="hero__subtitle hero-anim hero-anim--3">
+            Curated ethnic wear by Noolu Boutique that celebrates fine handloom craft and enduring elegance.
+          </p>
+          <div class="hero__actions hero-anim hero-anim--4">
+            <a href="#collections" class="btn btn--maroon btn--shine">SHOP NOW</a>
+            <a href="#artisan" class="btn btn--outline-dark">OUR CRAFT</a>
+          </div>
+          <div class="hero__highlights hero-anim hero-anim--4">
+            <span>Silk Mark Certified</span>
+            <span class="hero__dot" aria-hidden="true"></span>
+            <span>Handwoven in India</span>
+            <span class="hero__dot" aria-hidden="true"></span>
+            <span>Express Delivery</span>
+          </div>
+        </div>
+
+        <div class="hero__showcase hero-anim hero-anim--3">
+          <div class="hero__arch-frame">
+            <img
+              src="https://images.unsplash.com/photo-1787831082735-4e1beaa13f23?fm=jpg&q=85&w=1200&auto=format&fit=crop"
+              alt="Fashion model wearing Noolu Boutique maroon and gold zardozi embroidered lehenga with kundan jewelry"
+              class="hero__model-img"
+              fetchpriority="high" />
+          </div>
+          <div class="hero__editorial-tag">
+            <span class="hero__tag-kicker">SIGNATURE EDIT · 2026</span>
+            <strong class="hero__tag-title">Royal Zardozi Couture</strong>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. TRUST STRIP -->
+    <section class="trust-strip" aria-label="Store assurances">
+      <div class="container trust-strip__grid">
+        <div class="trust-strip__item reveal" style="--delay: 0ms;">
+          <span class="trust-strip__icon" aria-hidden="true">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"
+              stroke-linecap="round" stroke-linejoin="round">
+              <path d="M6 4h11" />
+              <path d="M6 9h11" />
+              <path d="M6 4h4a4 4 0 0 1 0 9H6l7.5 7" />
+            </svg>
+          </span>
+          <div class="trust-strip__text">
+            <strong class="trust-strip__heading">₹ COD Available</strong>
+            <span class="trust-strip__sub">Easy Cash on Delivery across 18,000+ pin codes</span>
+          </div>
+        </div>
+
+        <div class="trust-strip__item reveal" style="--delay: 90ms;">
+          <span class="trust-strip__icon" aria-hidden="true">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"
+              stroke-linecap="round" stroke-linejoin="round">
+              <rect x="2" y="5" width="13" height="11" rx="1" />
+              <path d="M15 9h4l3 3.5V16h-7V9z" />
+              <circle cx="6.5" cy="17.5" r="2" />
+              <circle cx="17.5" cy="17.5" r="2" />
+            </svg>
+          </span>
+          <div class="trust-strip__text">
+            <strong class="trust-strip__heading">Free Shipping</strong>
+            <span class="trust-strip__sub">Complimentary insured delivery above ₹1999</span>
+          </div>
+        </div>
+
+        <div class="trust-strip__item reveal" style="--delay: 180ms;">
+          <span class="trust-strip__icon" aria-hidden="true">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"
+              stroke-linecap="round" stroke-linejoin="round">
+              <path d="M12 3l7 3v6c0 4.5-3 7.8-7 9-4-1.2-7-4.5-7-9V6l7-3z" />
+              <path d="M9 12l2 2 4-4" />
+            </svg>
+          </span>
+          <div class="trust-strip__text">
+            <strong class="trust-strip__heading">Premium Quality</strong>
+            <span class="trust-strip__sub">Silk Mark certified &amp; artisan-verified</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. SHOP BY OCCASION -->
+    <section class="occasions section-pad" aria-labelledby="occasions-heading">
+      <div class="container">
+        <div class="section-heading reveal">
+          <h2 id="occasions-heading" class="section-heading__title">SHOP BY OCCASION</h2>
+        </div>
+
+        <div class="occasions__grid">
+          <a href="#collections" class="occasion-card reveal" style="--delay: 0ms;">
+            <div class="occasion-card__ring">
+              <img
+                src="https://images.pexels.com/photos/38773208/pexels-photo-38773208.jpeg?auto=compress&cs=tinysrgb&w=500"
+                alt="Indian bride wearing heavily embroidered wedding saree and gold ornaments"
+                class="occasion-card__img" loading="lazy" />
+            </div>
+            <span class="occasion-card__label">WEDDING</span>
+            <span class="occasion-card__meta">42 Bridal Pieces</span>
+          </a>
+
+          <a href="#collections" class="occasion-card reveal" style="--delay: 60ms;">
+            <div class="occasion-card__ring">
+              <img
+                src="https://images.pexels.com/photos/28943474/pexels-photo-28943474.jpeg?auto=compress&cs=tinysrgb&w=500"
+                alt="Woman styled in radiant festive orange silk saree" class="occasion-card__img" loading="lazy" />
+            </div>
+            <span class="occasion-card__label">FESTIVE</span>
+            <span class="occasion-card__meta">36 Silk Edits</span>
+          </a>
+
+          <a href="#collections" class="occasion-card reveal" style="--delay: 120ms;">
+            <div class="occasion-card__ring">
+              <img
+                src="https://images.pexels.com/photos/28316406/pexels-photo-28316406.jpeg?auto=compress&cs=tinysrgb&w=500"
+                alt="Evening party red and black saree look" class="occasion-card__img" loading="lazy" />
+            </div>
+            <span class="occasion-card__label">PARTY</span>
+            <span class="occasion-card__meta">28 Reception Looks</span>
+          </a>
+
+          <a href="#collections" class="occasion-card reveal" style="--delay: 180ms;">
+            <div class="occasion-card__ring">
+              <img
+                src="https://images.pexels.com/photos/39335345/pexels-photo-39335345.jpeg?auto=compress&cs=tinysrgb&w=500"
+                alt="Intricate Indian bridal henna and bangles for mehendi ceremony" class="occasion-card__img"
+                loading="lazy" />
+            </div>
+            <span class="occasion-card__label">MEHENDI</span>
+            <span class="occasion-card__meta">19 Floral Hues</span>
+          </a>
+
+          <a href="#collections" class="occasion-card reveal" style="--delay: 240ms;">
+            <div class="occasion-card__ring">
+              <img
+                src="https://images.pexels.com/photos/30703859/pexels-photo-30703859.jpeg?auto=compress&cs=tinysrgb&w=500"
+                alt="Breezy handloom saree and cotton kurta for everyday elegance" class="occasion-card__img"
+                loading="lazy" />
+            </div>
+            <span class="occasion-card__label">EVERYDAY</span>
+            <span class="occasion-card__meta">54 Handloom Picks</span>
+          </a>
+
+          <a href="#style-it" class="occasion-card reveal" style="--delay: 300ms;">
+            <div class="occasion-card__ring">
+              <img
+                src="https://images.pexels.com/photos/37485307/pexels-photo-37485307.jpeg?auto=compress&cs=tinysrgb&w=500"
+                alt="Intricate golden bangles, potlis, and traditional accessories" class="occasion-card__img"
+                loading="lazy" />
+            </div>
+            <span class="occasion-card__label">ACCESSORIES</span>
+            <span class="occasion-card__meta">31 Artisan Curations</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. ARTISAN SPOTLIGHT BANNER -->
+    <section class="artisan-banner" id="artisan" aria-labelledby="artisan-heading">
+      <div class="artisan-banner__content reveal">
+        <div class="artisan-banner__inner">
+          <p class="artisan-banner__eyebrow">
+            <span class="artisan-banner__dash" aria-hidden="true"></span>
+            <span>ARTISAN SPOTLIGHT</span>
+            <span class="artisan-banner__dash" aria-hidden="true"></span>
+          </p>
+          <h2 id="artisan-heading" class="artisan-banner__title">Handcrafted with Heritage</h2>
+          <p class="artisan-banner__text">
+            Each piece at Noolu Boutique is a labor of love, hand-woven and embroidered across Varanasi, Jaipur, and
+            Chanderi by third-generation karigars.
+          </p>
+          <div class="artisan-banner__stats">
+            <div class="artisan-stat">
+              <strong>140+</strong>
+              <span>Master Weavers</span>
+            </div>
+            <div class="artisan-stat">
+              <strong>18</strong>
+              <span>Craft Clusters</span>
+            </div>
+            <div class="artisan-stat">
+              <strong>100%</strong>
+              <span>Authentic Loom</span>
+            </div>
+          </div>
+          <a href="#collections" class="btn btn--gold btn--shine">MEET OUR ARTISANS</a>
+        </div>
+      </div>
+      <div class="artisan-banner__media">
+        <img src="https://images.pexels.com/photos/5174199/pexels-photo-5174199.jpeg?auto=compress&cs=tinysrgb&w=1200"
+          alt="Close-up of skilled Indian artisan weaving silk and gold zari threads on a wooden handloom"
+          class="artisan-banner__img" loading="lazy" />
+      </div>
+    </section>
+
+    <!-- 6. CURATED COLLECTIONS -->
+    <section class="collections section-pad" id="collections" aria-labelledby="collections-heading">
+      <div class="container">
+        <div class="section-heading reveal">
+          <h2 id="collections-heading" class="section-heading__title">CURATED COLLECTIONS</h2>
+        </div>
+
+        <!-- Collection Filter Tabs -->
+        <div class="collections__tabs reveal" role="tablist" aria-label="Collection categories">
+          <button type="button" class="tab-pill tab-pill--active" role="tab" aria-selected="true"
+            data-tab="best-sellers">
+            BEST SELLERS
+          </button>
+          <button type="button" class="tab-pill" role="tab" aria-selected="false" data-tab="new-arrivals">
+            NEW ARRIVALS
+          </button>
+          <button type="button" class="tab-pill" role="tab" aria-selected="false" data-tab="ethnic-sets">
+            ETHNIC SETS
+          </button>
+          <button type="button" class="tab-pill" role="tab" aria-selected="false" data-tab="premium-edit">
+            PREMIUM EDIT
+          </button>
+        </div>
+
+        <!-- Panel 1: BEST SELLERS (Default Active) -->
+        <div class="collections__grid" data-tab-panel="best-sellers">
+          <article class="product-card reveal" style="--delay: 0ms;">
+            <div class="product-card__media">
+              <span class="product-card__badge">BESTSELLER</span>
+              <img
+                src="https://images.pexels.com/photos/28943474/pexels-photo-28943474.jpeg?auto=compress&cs=tinysrgb&w=700"
+                alt="Embellished Organza Saree with antique gold zari border" class="product-card__img"
+                loading="lazy" />
+              <button type="button" class="product-card__wishlist"
+                aria-label="Save Embellished Organza Saree to wishlist" aria-pressed="false">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"
+                  stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path
+                    d="M12 20.4s-7.5-4.7-9.6-9.1C.8 7.9 2.9 4.5 6.4 4.5c2 0 3.7 1 4.6 2.5.9-1.5 2.6-2.5 4.6-2.5 3.5 0 5.6 3.4 4 6.8-2.1 4.4-7.6 9.1-7.6 9.1z" />
+                </svg>
+              </button>
+              <button type="button" class="product-card__quick-add" data-product="Embellished Organza Saree">
+                + ADD TO BAG
+              </button>
+            </div>
+            <div class="product-card__info">
+              <p class="product-card__craft">Pure Chanderi Organza · Zari Border</p>
+              <h3 class="product-card__name">Embellished Organza Saree</h3>
+              <div class="product-card__meta">
+                <p class="product-card__price">₹2,899 <span class="product-card__mrp">₹3,499</span></p>
+                <span class="product-card__rating" aria-label="Rated 4.9 out of 5">★ 4.9 (142)</span>
+              </div>
+              <div class="product-card__swatches" aria-label="Available shades">
+                <span class="swatch" style="background-color: #C95B2B;" title="Sindoor Orange"></span>
+                <span class="swatch" style="background-color: #6B1D2A;" title="Maroon"></span>
+                <span class="swatch" style="background-color: #C6A15B;" title="Antique Gold"></span>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card reveal" style="--delay: 80ms;">
+            <div class="product-card__media">
+              <span class="product-card__badge">HANDCRAFTED</span>
+              <img
+                src="https://images.pexels.com/photos/13204678/pexels-photo-13204678.jpeg?auto=compress&cs=tinysrgb&w=700"
+                alt="Zari Embroidered Lehenga in royal crimson silk" class="product-card__img" loading="lazy" />
+              <button type="button" class="product-card__wishlist"
+                aria-label="Save Zari Embroidered Lehenga to wishlist" aria-pressed="false">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"
+                  stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path
+                    d="M12 20.4s-7.5-4.7-9.6-9.1C.8 7.9 2.9 4.5 6.4 4.5c2 0 3.7 1 4.6 2.5.9-1.5 2.6-2.5 4.6-2.5 3.5 0 5.6 3.4 4 6.8-2.1 4.4-7.6 9.1-7.6 9.1z" />
+                </svg>
+              </button>
+              <button type="button" class="product-card__quick-add" data-product="Zari Embroidered Lehenga">
+                + ADD TO BAG
+              </button>
+            </div>
+            <div class="product-card__info">
+              <p class="product-card__craft">Raw Silk · Hand Zardozi Motif</p>
+              <h3 class="product-card__name">Zari Embroidered Lehenga</h3>
+              <div class="product-card__meta">
+                <p class="product-card__price">₹5,999 <span class="product-card__mrp">₹7,299</span></p>
+                <span class="product-card__rating" aria-label="Rated 4.9 out of 5">★ 4.9 (98)</span>
+              </div>
+              <div class="product-card__swatches" aria-label="Available shades">
+                <span class="swatch" style="background-color: #6B1D2A;" title="Crimson Maroon"></span>
+                <span class="swatch" style="background-color: #204E3A;" title="Emerald"></span>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card reveal" style="--delay: 160ms;">
+            <div class="product-card__media">
+              <span class="product-card__badge">PURE SILK</span>
+              <img
+                src="https://images.pexels.com/photos/27575104/pexels-photo-27575104.jpeg?auto=compress&cs=tinysrgb&w=700"
+                alt="Handwoven Silk Kurta Set with artisanal threadwork" class="product-card__img" loading="lazy" />
+              <button type="button" class="product-card__wishlist"
+                aria-label="Save Handwoven Silk Kurta Set to wishlist" aria-pressed="false">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"
+                  stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path
+                    d="M12 20.4s-7.5-4.7-9.6-9.1C.8 7.9 2.9 4.5 6.4 4.5c2 0 3.7 1 4.6 2.5.9-1.5 2.6-2.5 4.6-2.5 3.5 0 5.6 3.4 4 6.8-2.1 4.4-7.6 9.1-7.6 9.1z" />
+                </svg>
+              </button>
+              <button type="button" class="product-card__quick-add" data-product="Handwoven Silk Kurta Set">
+                + ADD TO BAG
+              </button>
+            </div>
+            <div class="product-card__info">
+              <p class="product-card__craft">Tussar Silk · Organza Dupatta</p>
+              <h3 class="product-card__name">Handwoven Silk Kurta Set</h3>
+              <div class="product-card__meta">
+                <p class="product-card__price">₹2,199 <span class="product-card__mrp">₹2,799</span></p>
+                <span class="product-card__rating" aria-label="Rated 4.8 out of 5">★ 4.8 (115)</span>
+              </div>
+              <div class="product-card__swatches" aria-label="Available shades">
+                <span class="swatch" style="background-color: #D8B98A;" title="Champagne Beige"></span>
+                <span class="swatch" style="background-color: #8E3A46;" title="Rosewood"></span>
+                <span class="swatch" style="background-color: #3D4E45;" title="Sage Olive"></span>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card reveal" style="--delay: 240ms;">
+            <div class="product-card__media">
+              <span class="product-card__badge">FESTIVE PICK</span>
+              <img
+                src="https://images.pexels.com/photos/30249383/pexels-photo-30249383.jpeg?auto=compress&cs=tinysrgb&w=700"
+                alt="Anarkali Suit Set tailored in flowing festive silk" class="product-card__img" loading="lazy" />
+              <button type="button" class="product-card__wishlist" aria-label="Save Anarkali Suit Set to wishlist"
+                aria-pressed="false">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"
+                  stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path
+                    d="M12 20.4s-7.5-4.7-9.6-9.1C.8 7.9 2.9 4.5 6.4 4.5c2 0 3.7 1 4.6 2.5.9-1.5 2.6-2.5 4.6-2.5 3.5 0 5.6 3.4 4 6.8-2.1 4.4-7.6 9.1-7.6 9.1z" />
+                </svg>
+              </button>
+              <button type="button" class="product-card__quick-add" data-product="Anarkali Suit Set">
+                + ADD TO BAG
+              </button>
+            </div>
+            <div class="product-card__info">
+              <p class="product-card__craft">Chanderi Silk · Gota Patti Hem</p>
+              <h3 class="product-card__name">Anarkali Suit Set</h3>
+              <div class="product-card__meta">
+                <p class="product-card__price">₹2,699 <span class="product-card__mrp">₹3,299</span></p>
+                <span class="product-card__rating" aria-label="Rated 4.8 out of 5">★ 4.8 (84)</span>
+              </div>
+              <div class="product-card__swatches" aria-label="Available shades">
+                <span class="swatch" style="background-color: #E3A78E;" title="Peach Coral"></span>
+                <span class="swatch" style="background-color: #6B1D2A;" title="Wine Maroon"></span>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <!-- Panel 2: NEW ARRIVALS -->
+        <div class="collections__grid" data-tab-panel="new-arrivals" hidden>
+          <article class="product-card">
+            <div class="product-card__media">
+              <span class="product-card__badge">NEW IN</span>
+              <img
+                src="https://images.pexels.com/photos/28054616/pexels-photo-28054616.jpeg?auto=compress&cs=tinysrgb&w=700"
+                alt="Emerald & Silver Kanjeevaram Tissue Saree" class="product-card__img" loading="lazy" />
+              <button type="button" class="product-card__wishlist"
+                aria-label="Save Emerald Kanjeevaram Saree to wishlist" aria-pressed="false">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"
+                  stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path
+                    d="M12 20.4s-7.5-4.7-9.6-9.1C.8 7.9 2.9 4.5 6.4 4.5c2 0 3.7 1 4.6 2.5.9-1.5 2.6-2.5 4.6-2.5 3.5 0 5.6 3.4 4 6.8-2.1 4.4-7.6 9.1-7.6 9.1z" />
+                </svg>
+              </button>
+              <button type="button" class="product-card__quick-add" data-product="Emerald Kanjeevaram Saree">
+                + ADD TO BAG
+              </button>
+            </div>
+            <div class="product-card__info">
+              <p class="product-card__craft">Pure Mulberry · Silver Zari</p>
+              <h3 class="product-card__name">Emerald Kanjeevaram Saree</h3>
+              <div class="product-card__meta">
+                <p class="product-card__price">₹4,499 <span class="product-card__mrp">₹5,199</span></p>
+                <span class="product-card__rating">★ 5.0 (31)</span>
+              </div>
+              <div class="product-card__swatches">
+                <span class="swatch" style="background-color: #1F5B42;"></span>
+                <span class="swatch" style="background-color: #C6A15B;"></span>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card">
+            <div class="product-card__media">
+              <span class="product-card__badge">NEW IN</span>
+              <img
+                src="https://images.pexels.com/photos/28316406/pexels-photo-28316406.jpeg?auto=compress&cs=tinysrgb&w=700"
+                alt="Crimson & Noir Handloom Saree" class="product-card__img" loading="lazy" />
+              <button type="button" class="product-card__wishlist" aria-label="Save Crimson Handloom Saree to wishlist"
+                aria-pressed="false">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"
+                  stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path
+                    d="M12 20.4s-7.5-4.7-9.6-9.1C.8 7.9 2.9 4.5 6.4 4.5c2 0 3.7 1 4.6 2.5.9-1.5 2.6-2.5 4.6-2.5 3.5 0 5.6 3.4 4 6.8-2.1 4.4-7.6 9.1-7.6 9.1z" />
+                </svg>
+              </button>
+              <button type="button" class="product-card__quick-add" data-product="Crimson Handloom Saree">
+                + ADD TO BAG
+              </button>
+            </div>
+            <div class="product-card__info">
+              <p class="product-card__craft">Banarasi Georgette · Woven Pallu</p>
+              <h3 class="product-card__name">Crimson Handloom Saree</h3>
+              <div class="product-card__meta">
+                <p class="product-card__price">₹3,299 <span class="product-card__mrp">₹3,999</span></p>
+                <span class="product-card__rating">★ 4.9 (46)</span>
+              </div>
+              <div class="product-card__swatches">
+                <span class="swatch" style="background-color: #9E1B24;"></span>
+                <span class="swatch" style="background-color: #2B1B17;"></span>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card">
+            <div class="product-card__media">
+              <span class="product-card__badge">NEW IN</span>
+              <img
+                src="https://images.pexels.com/photos/30703859/pexels-photo-30703859.jpeg?auto=compress&cs=tinysrgb&w=700"
+                alt="Traditional Ivory & Red Tant Saree" class="product-card__img" loading="lazy" />
+              <button type="button" class="product-card__wishlist" aria-label="Save Shantipur Jamdani Saree to wishlist"
+                aria-pressed="false">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"
+                  stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path
+                    d="M12 20.4s-7.5-4.7-9.6-9.1C.8 7.9 2.9 4.5 6.4 4.5c2 0 3.7 1 4.6 2.5.9-1.5 2.6-2.5 4.6-2.5 3.5 0 5.6 3.4 4 6.8-2.1 4.4-7.6 9.1-7.6 9.1z" />
+                </svg>
+              </button>
+              <button type="button" class="product-card__quick-add" data-product="Shantipur Jamdani Saree">
+                + ADD TO BAG
+              </button>
+            </div>
+            <div class="product-card__info">
+              <p class="product-card__craft">Muslin Cotton · Hand Jamdani</p>
+              <h3 class="product-card__name">Shantipur Jamdani Saree</h3>
+              <div class="product-card__meta">
+                <p class="product-card__price">₹2,799 <span class="product-card__mrp">₹3,399</span></p>
+                <span class="product-card__rating">★ 4.8 (29)</span>
+              </div>
+              <div class="product-card__swatches">
+                <span class="swatch" style="background-color: #FBF6EE; border: 1px solid #C6A15B;"></span>
+                <span class="swatch" style="background-color: #B22222;"></span>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card">
+            <div class="product-card__media">
+              <span class="product-card__badge">NEW IN</span>
+              <img
+                src="https://images.pexels.com/photos/38773208/pexels-photo-38773208.jpeg?auto=compress&cs=tinysrgb&w=700"
+                alt="Royal Bridal Zari Silk Saree" class="product-card__img" loading="lazy" />
+              <button type="button" class="product-card__wishlist" aria-label="Save Royal Bridal Zari Saree to wishlist"
+                aria-pressed="false">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"
+                  stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path
+                    d="M12 20.4s-7.5-4.7-9.6-9.1C.8 7.9 2.9 4.5 6.4 4.5c2 0 3.7 1 4.6 2.5.9-1.5 2.6-2.5 4.6-2.5 3.5 0 5.6 3.4 4 6.8-2.1 4.4-7.6 9.1-7.6 9.1z" />
+                </svg>
+              </button>
+              <button type="button" class="product-card__quick-add" data-product="Royal Bridal Zari Saree">
+                + ADD TO BAG
+              </button>
+            </div>
+            <div class="product-card__info">
+              <p class="product-card__craft">Pure Katan Silk · Kadwa Weave</p>
+              <h3 class="product-card__name">Royal Bridal Zari Saree</h3>
+              <div class="product-card__meta">
+                <p class="product-card__price">₹6,499 <span class="product-card__mrp">₹7,899</span></p>
+                <span class="product-card__rating">★ 5.0 (54)</span>
+              </div>
+              <div class="product-card__swatches">
+                <span class="swatch" style="background-color: #6B1D2A;"></span>
+                <span class="swatch" style="background-color: #C6A15B;"></span>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <!-- Panel 3: ETHNIC SETS -->
+        <div class="collections__grid" data-tab-panel="ethnic-sets" hidden>
+          <article class="product-card">
+            <div class="product-card__media">
+              <span class="product-card__badge">3-PIECE SET</span>
+              <img
+                src="https://images.unsplash.com/photo-1743090834072-4f70339bc917?fm=jpg&q=85&w=900&auto=format&fit=crop"
+                alt="Pastel Kanjeevaram Silk Saree & Blouse Set" class="product-card__img" loading="lazy" />
+              <button type="button" class="product-card__wishlist" aria-label="Save Maroon Velvet Kurta Set to wishlist"
+                aria-pressed="false">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"
+                  stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path
+                    d="M12 20.4s-7.5-4.7-9.6-9.1C.8 7.9 2.9 4.5 6.4 4.5c2 0 3.7 1 4.6 2.5.9-1.5 2.6-2.5 4.6-2.5 3.5 0 5.6 3.4 4 6.8-2.1 4.4-7.6 9.1-7.6 9.1z" />
+                </svg>
+              </button>
+              <button type="button" class="product-card__quick-add" data-product="Maroon Velvet Kurta Set">
+                + ADD TO BAG
+              </button>
+            </div>
+            <div class="product-card__info">
+              <p class="product-card__craft">Silk Velvet · Resham Embroidery</p>
+              <h3 class="product-card__name">Maroon Velvet Kurta Set</h3>
+              <div class="product-card__meta">
+                <p class="product-card__price">₹3,499 <span class="product-card__mrp">₹4,199</span></p>
+                <span class="product-card__rating">★ 4.9 (73)</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card">
+            <div class="product-card__media">
+              <span class="product-card__badge">3-PIECE SET</span>
+              <img
+                src="https://images.pexels.com/photos/27575104/pexels-photo-27575104.jpeg?auto=compress&cs=tinysrgb&w=700"
+                alt="Chikankari Festive Sharara Set" class="product-card__img" loading="lazy" />
+              <button type="button" class="product-card__wishlist" aria-label="Save Chikankari Sharara Set to wishlist"
+                aria-pressed="false">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"
+                  stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path
+                    d="M12 20.4s-7.5-4.7-9.6-9.1C.8 7.9 2.9 4.5 6.4 4.5c2 0 3.7 1 4.6 2.5.9-1.5 2.6-2.5 4.6-2.5 3.5 0 5.6 3.4 4 6.8-2.1 4.4-7.6 9.1-7.6 9.1z" />
+                </svg>
+              </button>
+              <button type="button" class="product-card__quick-add" data-product="Chikankari Sharara Set">
+                + ADD TO BAG
+              </button>
+            </div>
+            <div class="product-card__info">
+              <p class="product-card__craft">Lucknowi Chikankari · Viscose Silk</p>
+              <h3 class="product-card__name">Chikankari Sharara Set</h3>
+              <div class="product-card__meta">
+                <p class="product-card__price">₹2,999 <span class="product-card__mrp">₹3,599</span></p>
+                <span class="product-card__rating">★ 4.8 (61)</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card">
+            <div class="product-card__media">
+              <span class="product-card__badge">3-PIECE SET</span>
+              <img
+                src="https://images.pexels.com/photos/30249383/pexels-photo-30249383.jpeg?auto=compress&cs=tinysrgb&w=700"
+                alt="Gota Patti Palazzo Suit Set" class="product-card__img" loading="lazy" />
+              <button type="button" class="product-card__wishlist" aria-label="Save Gota Patti Palazzo Set to wishlist"
+                aria-pressed="false">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"
+                  stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path
+                    d="M12 20.4s-7.5-4.7-9.6-9.1C.8 7.9 2.9 4.5 6.4 4.5c2 0 3.7 1 4.6 2.5.9-1.5 2.6-2.5 4.6-2.5 3.5 0 5.6 3.4 4 6.8-2.1 4.4-7.6 9.1-7.6 9.1z" />
+                </svg>
+              </button>
+              <button type="button" class="product-card__quick-add" data-product="Gota Patti Palazzo Set">
+                + ADD TO BAG
+              </button>
+            </div>
+            <div class="product-card__info">
+              <p class="product-card__craft">Jaipur Gota Patti · Chiffon</p>
+              <h3 class="product-card__name">Gota Patti Palazzo Set</h3>
+              <div class="product-card__meta">
+                <p class="product-card__price">₹2,499 <span class="product-card__mrp">₹2,999</span></p>
+                <span class="product-card__rating">★ 4.7 (49)</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card">
+            <div class="product-card__media">
+              <span class="product-card__badge">3-PIECE SET</span>
+              <img
+                src="https://images.pexels.com/photos/13204678/pexels-photo-13204678.jpeg?auto=compress&cs=tinysrgb&w=700"
+                alt="Kalidar Silk Anarkali Gown Set" class="product-card__img" loading="lazy" />
+              <button type="button" class="product-card__wishlist" aria-label="Save Kalidar Silk Anarkali to wishlist"
+                aria-pressed="false">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"
+                  stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path
+                    d="M12 20.4s-7.5-4.7-9.6-9.1C.8 7.9 2.9 4.5 6.4 4.5c2 0 3.7 1 4.6 2.5.9-1.5 2.6-2.5 4.6-2.5 3.5 0 5.6 3.4 4 6.8-2.1 4.4-7.6 9.1-7.6 9.1z" />
+                </svg>
+              </button>
+              <button type="button" class="product-card__quick-add" data-product="Kalidar Silk Anarkali">
+                + ADD TO BAG
+              </button>
+            </div>
+            <div class="product-card__info">
+              <p class="product-card__craft">16-Kali Silk · Sequined Dupatta</p>
+              <h3 class="product-card__name">Kalidar Silk Anarkali</h3>
+              <div class="product-card__meta">
+                <p class="product-card__price">₹3,799 <span class="product-card__mrp">₹4,499</span></p>
+                <span class="product-card__rating">★ 4.9 (88)</span>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <!-- Panel 4: PREMIUM EDIT -->
+        <div class="collections__grid" data-tab-panel="premium-edit" hidden>
+          <article class="product-card">
+            <div class="product-card__media">
+              <span class="product-card__badge">COUTURE</span>
+              <img
+                src="https://images.pexels.com/photos/38773208/pexels-photo-38773208.jpeg?auto=compress&cs=tinysrgb&w=800"
+                alt="Noolu Couture Bridal Saree" class="product-card__img" loading="lazy" />
+              <button type="button" class="product-card__wishlist"
+                aria-label="Save Noolu Couture Bridal Saree to wishlist" aria-pressed="false">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"
+                  stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path
+                    d="M12 20.4s-7.5-4.7-9.6-9.1C.8 7.9 2.9 4.5 6.4 4.5c2 0 3.7 1 4.6 2.5.9-1.5 2.6-2.5 4.6-2.5 3.5 0 5.6 3.4 4 6.8-2.1 4.4-7.6 9.1-7.6 9.1z" />
+                </svg>
+              </button>
+              <button type="button" class="product-card__quick-add" data-product="Noolu Couture Bridal Saree">
+                + ADD TO BAG
+              </button>
+            </div>
+            <div class="product-card__info">
+              <p class="product-card__craft">Pure Zari · Handwoven Heirloom</p>
+              <h3 class="product-card__name">Noolu Couture Bridal Saree</h3>
+              <div class="product-card__meta">
+                <p class="product-card__price">₹8,999 <span class="product-card__mrp">₹10,499</span></p>
+                <span class="product-card__rating">★ 5.0 (42)</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card">
+            <div class="product-card__media">
+              <span class="product-card__badge">COUTURE</span>
+              <img
+                src="https://images.pexels.com/photos/28054616/pexels-photo-28054616.jpeg?auto=compress&cs=tinysrgb&w=700"
+                alt="Paithani Peacock Motif Silk Saree" class="product-card__img" loading="lazy" />
+              <button type="button" class="product-card__wishlist" aria-label="Save Paithani Silk Saree to wishlist"
+                aria-pressed="false">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"
+                  stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path
+                    d="M12 20.4s-7.5-4.7-9.6-9.1C.8 7.9 2.9 4.5 6.4 4.5c2 0 3.7 1 4.6 2.5.9-1.5 2.6-2.5 4.6-2.5 3.5 0 5.6 3.4 4 6.8-2.1 4.4-7.6 9.1-7.6 9.1z" />
+                </svg>
+              </button>
+              <button type="button" class="product-card__quick-add" data-product="Paithani Silk Saree">
+                + ADD TO BAG
+              </button>
+            </div>
+            <div class="product-card__info">
+              <p class="product-card__craft">Yeola Handloom · 240 Craft Hours</p>
+              <h3 class="product-card__name">Paithani Peacock Saree</h3>
+              <div class="product-card__meta">
+                <p class="product-card__price">₹7,499 <span class="product-card__mrp">₹8,999</span></p>
+                <span class="product-card__rating">★ 4.9 (27)</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card">
+            <div class="product-card__media">
+              <span class="product-card__badge">COUTURE</span>
+              <img
+                src="https://images.unsplash.com/photo-1742891603141-95b87334ce00?fm=jpg&q=80&w=900&auto=format&fit=crop"
+                alt="Maharani Zardozi Bridal Lehenga" class="product-card__img" loading="lazy" />
+              <button type="button" class="product-card__wishlist"
+                aria-label="Save Maharani Zardozi Lehenga to wishlist" aria-pressed="false">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"
+                  stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path
+                    d="M12 20.4s-7.5-4.7-9.6-9.1C.8 7.9 2.9 4.5 6.4 4.5c2 0 3.7 1 4.6 2.5.9-1.5 2.6-2.5 4.6-2.5 3.5 0 5.6 3.4 4 6.8-2.1 4.4-7.6 9.1-7.6 9.1z" />
+                </svg>
+              </button>
+              <button type="button" class="product-card__quick-add" data-product="Maharani Zardozi Lehenga">
+                + ADD TO BAG
+              </button>
+            </div>
+            <div class="product-card__info">
+              <p class="product-card__craft">Velvet &amp; Silk · Dabka Work</p>
+              <h3 class="product-card__name">Maharani Zardozi Lehenga</h3>
+              <div class="product-card__meta">
+                <p class="product-card__price">₹9,499 <span class="product-card__mrp">₹11,500</span></p>
+                <span class="product-card__rating">★ 5.0 (38)</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card">
+            <div class="product-card__media">
+              <span class="product-card__badge">COUTURE</span>
+              <img
+                src="https://images.unsplash.com/photo-1787831082735-4e1beaa13f23?fm=jpg&q=80&w=900&auto=format&fit=crop"
+                alt="Banarasi Brocade Signature Saree" class="product-card__img" loading="lazy" />
+              <button type="button" class="product-card__wishlist"
+                aria-label="Save Banarasi Brocade Signature Saree to wishlist" aria-pressed="false">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"
+                  stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path
+                    d="M12 20.4s-7.5-4.7-9.6-9.1C.8 7.9 2.9 4.5 6.4 4.5c2 0 3.7 1 4.6 2.5.9-1.5 2.6-2.5 4.6-2.5 3.5 0 5.6 3.4 4 6.8-2.1 4.4-7.6 9.1-7.6 9.1z" />
+                </svg>
+              </button>
+              <button type="button" class="product-card__quick-add" data-product="Banarasi Brocade Saree">
+                + ADD TO BAG
+              </button>
+            </div>
+            <div class="product-card__info">
+              <p class="product-card__craft">Pure Mulberry · Antique Tissue</p>
+              <h3 class="product-card__name">Banarasi Brocade Saree</h3>
+              <div class="product-card__meta">
+                <p class="product-card__price">₹6,899 <span class="product-card__mrp">₹8,199</span></p>
+                <span class="product-card__rating">★ 4.9 (51)</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. JEWELRY COLLECTION BANNER -->
+    <section class="jewelry-banner" id="jewelry" aria-labelledby="jewelry-heading">
+      <div class="container jewelry-banner__grid">
+        <div class="jewelry-banner__content reveal">
+          <p class="jewelry-banner__eyebrow">HAND-SET KUNDAN &amp; POLKI</p>
+          <h2 id="jewelry-heading" class="jewelry-banner__title">JEWELRY COLLECTION</h2>
+          <p class="jewelry-banner__text">
+            Traditional designs crafted in 22K gold-plated brass with uncut Kundan stones, freshwater pearls, and
+            Meenakari accents for modern grace.
+          </p>
+          <a href="#style-it" class="btn btn--maroon btn--shine">EXPLORE JEWELRY</a>
+        </div>
+        <div class="jewelry-banner__media reveal" style="--delay: 120ms;">
+          <img
+            src="https://images.pexels.com/photos/33154729/pexels-photo-33154729.jpeg?auto=compress&cs=tinysrgb&w=1000"
+            alt="Traditional Indian Kundan necklace and matching earrings resting on cream silk"
+            class="jewelry-banner__img" loading="lazy" />
+        </div>
+      </div>
+    </section>
+
+    <!-- 8. STYLE IT YOUR WAY -->
+    <section class="style-combo section-pad" id="style-it" aria-labelledby="style-it-heading">
+      <div class="container">
+        <div class="section-heading reveal">
+          <h2 id="style-it-heading" class="section-heading__title">STYLE IT YOUR WAY</h2>
+        </div>
+
+        <div class="style-combo__row">
+          <article class="combo-item reveal" style="--delay: 0ms;">
+            <div class="combo-item__media">
+              <img
+                src="https://images.pexels.com/photos/30249383/pexels-photo-30249383.jpeg?auto=compress&cs=tinysrgb&w=500"
+                alt="Peach Embroidered Anarkali" class="combo-item__img" loading="lazy" />
+            </div>
+            <span class="combo-item__cat">Chanderi Silk</span>
+            <h3 class="combo-item__name">Peach Embroidered Anarkali</h3>
+            <p class="combo-item__price">₹2,899</p>
+          </article>
+
+          <span class="combo-plus" aria-hidden="true">+</span>
+
+          <article class="combo-item reveal" style="--delay: 80ms;">
+            <div class="combo-item__media">
+              <img
+                src="https://images.pexels.com/photos/36841599/pexels-photo-36841599.jpeg?auto=compress&cs=tinysrgb&w=500"
+                alt="Kundan Earrings" class="combo-item__img" loading="lazy" />
+            </div>
+            <span class="combo-item__cat">22K Gold-Plated</span>
+            <h3 class="combo-item__name">Kundan Earrings</h3>
+            <p class="combo-item__price">₹1,299</p>
+          </article>
+
+          <span class="combo-plus" aria-hidden="true">+</span>
+
+          <article class="combo-item reveal" style="--delay: 160ms;">
+            <div class="combo-item__media">
+              <img
+                src="https://images.pexels.com/photos/31518178/pexels-photo-31518178.jpeg?auto=compress&cs=tinysrgb&w=600"
+                alt="Beaded Potli Bag with Gemstone Embroidery" class="combo-item__img" loading="lazy" />
+            </div>
+            <span class="combo-item__cat">Zari Velvet</span>
+            <h3 class="combo-item__name">Potli Bag</h3>
+            <p class="combo-item__price">₹899</p>
+          </article>
+
+          <span class="combo-plus" aria-hidden="true">+</span>
+
+          <article class="combo-item reveal" style="--delay: 240ms;">
+            <div class="combo-item__media">
+              <img
+                src="https://images.pexels.com/photos/13013630/pexels-photo-13013630.jpeg?auto=compress&cs=tinysrgb&w=600"
+                alt="Handcrafted Embellished Juttis with Traditional Embroidery" class="combo-item__img"
+                loading="lazy" />
+            </div>
+            <span class="combo-item__cat">Hand-Stitched Dabka</span>
+            <h3 class="combo-item__name">Embellished Juttis</h3>
+            <p class="combo-item__price">₹1,499</p>
+          </article>
+        </div>
+
+        <!-- Complete the Look Bundle Bar -->
+        <div class="combo-summary reveal" style="--delay: 260ms;">
+          <div class="combo-summary__pricing">
+            <span class="combo-summary__label">4-PIECE CURATED LOOK</span>
+            <div class="combo-summary__total">
+              <strong>₹5,999</strong>
+              <span class="combo-summary__mrp">₹6,596</span>
+              <span class="combo-summary__save">Save ₹597</span>
+            </div>
+          </div>
+          <button type="button" class="btn btn--maroon btn--shine" id="add-bundle-btn">
+            ADD COMPLETE LOOK TO BAG
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- 9. OFFER STRIP -->
+    <section class="offer-strip" id="offers" aria-label="Exclusive boutique offers">
+      <div class="container offer-strip__grid">
+        <div class="offer-strip__item reveal" style="--delay: 0ms;">
+          <span class="offer-strip__icon" aria-hidden="true">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"
+              stroke-linecap="round" stroke-linejoin="round">
+              <line x1="19" y1="5" x2="5" y2="19" />
+              <circle cx="6.5" cy="6.5" r="2.5" />
+              <circle cx="17.5" cy="17.5" r="2.5" />
+            </svg>
+          </span>
+          <div class="offer-strip__text">
+            <span class="offer-strip__label">SEASONAL OFFER</span>
+            <strong class="offer-strip__main">FLAT 20% OFF</strong>
+            <span class="offer-strip__sub">ON ORDERS ABOVE ₹3999</span>
+          </div>
+        </div>
+
+        <div class="offer-strip__item reveal" style="--delay: 90ms;">
+          <span class="offer-strip__icon" aria-hidden="true">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"
+              stroke-linecap="round" stroke-linejoin="round">
+              <polyline points="20 12 20 22 4 22 4 12" />
+              <rect x="2" y="7" width="20" height="5" />
+              <line x1="12" y1="22" x2="12" y2="7" />
+              <path d="M12 7H7.5a2.5 2.5 0 0 1 0-5C11 2 12 7 12 7z" />
+              <path d="M12 7h4.5a2.5 2.5 0 0 0 0-5C13 2 12 7 12 7z" />
+            </svg>
+          </span>
+          <div class="offer-strip__text">
+            <span class="offer-strip__label">FESTIVE SPECIAL</span>
+            <strong class="offer-strip__main">EXTRA 10% OFF</strong>
+            <span class="offer-strip__sub">USE CODE: FESTIVE10</span>
+          </div>
+        </div>
+
+        <div class="offer-strip__item reveal" style="--delay: 180ms;">
+          <span class="offer-strip__icon" aria-hidden="true">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"
+              stroke-linecap="round" stroke-linejoin="round">
+              <path d="M12 2l2.4 6.6L21 11l-6.6 2.4L12 20l-2.4-6.6L3 11l6.6-2.4L12 2z" />
+            </svg>
+          </span>
+          <div class="offer-strip__text">
+            <span class="offer-strip__label">NEW USER OFFER</span>
+            <strong class="offer-strip__main">FLAT 15% OFF</strong>
+            <span class="offer-strip__sub">ON YOUR FIRST ORDER</span>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ======================================================================
+       10. FOOTER
+       ====================================================================== -->
+  <footer class="site-footer">
+    <div class="container site-footer__grid">
+      <!-- Column 1: About -->
+      <div class="site-footer__col">
+        <a href="#top" class="footer-brand">
+          <span class="footer-brand__name">Noolu Boutique</span>
+          <span class="footer-brand__tagline">ETHNIC LUXURY</span>
+        </a>
+        <p class="site-footer__about">
+          Celebrating India's timeless weaving heritage with handloom sarees, heirloom lehengas, tailored silk kurtas,
+          and Kundan jewelry crafted for modern grace.
+        </p>
+        <p class="site-footer__studio">
+          Flagship Atelier: 14 Heritage Lane, Kochi &amp; Bengaluru<br />
+          Concierge: concierge@nooluboutique.in · Mon–Sat, 10 AM – 7 PM
+        </p>
+        <div class="social-links" aria-label="Follow Noolu Boutique on social media">
+          <a href="#top" class="social-links__item" aria-label="Instagram">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"
+              stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <rect x="3" y="3" width="18" height="18" rx="5" />
+              <circle cx="12" cy="12" r="4" />
+              <circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none" />
+            </svg>
+          </a>
+          <a href="#top" class="social-links__item" aria-label="Facebook">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"
+              stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z" />
+            </svg>
+          </a>
+          <a href="#top" class="social-links__item" aria-label="Pinterest">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"
+              stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="12" cy="12" r="9" />
+              <path d="M9.5 16.5l1.5-6" />
+              <path d="M10.5 13.5a2.8 2.8 0 1 0 3.5-3.3 3 3 0 0 0-3.8 2.5" />
+            </svg>
+          </a>
+          <a href="#top" class="social-links__item" aria-label="YouTube">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"
+              stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <rect x="2.5" y="6" width="19" height="12" rx="3" />
+              <polygon points="10,9.5 15.5,12 10,14.5" fill="currentColor" stroke="none" />
+            </svg>
+          </a>
+        </div>
+      </div>
+
+      <!-- Column 2: Shop -->
+      <div class="site-footer__col">
+        <h3 class="site-footer__heading">SHOP</h3>
+        <ul class="site-footer__links">
+          <li><a href="#collections">Handloom Sarees</a></li>
+          <li><a href="#collections">Bridal Lehengas</a></li>
+          <li><a href="#collections">Silk Kurta Sets</a></li>
+          <li><a href="#jewelry">Kundan &amp; Polki Jewelry</a></li>
+          <li><a href="#style-it">Potlis &amp; Juttis</a></li>
+        </ul>
+      </div>
+
+      <!-- Column 3: Customer Care -->
+      <div class="site-footer__col">
+        <h3 class="site-footer__heading">CUSTOMER CARE</h3>
+        <ul class="site-footer__links">
+          <li><a href="#top">Track Your Order</a></li>
+          <li><a href="#top">Shipping &amp; Delivery</a></li>
+          <li><a href="#top">Returns &amp; Exchanges</a></li>
+          <li><a href="#top">Size &amp; Draping Guide</a></li>
+          <li><a href="#top">Bridal Appointments</a></li>
+        </ul>
+      </div>
+
+      <!-- Column 4: Newsletter -->
+      <div class="site-footer__col">
+        <h3 class="site-footer__heading">JOIN NOOLU CIRCLE</h3>
+        <p class="site-footer__newsletter-text">
+          Receive early access to limited handloom drops, trunk shows, and bespoke styling notes.
+        </p>
+        <form class="newsletter-form" id="newsletter-form" onsubmit="return false;">
+          <label for="newsletter-email" class="sr-only">Email address</label>
+          <input type="email" id="newsletter-email" class="newsletter-form__input" placeholder="Enter your email"
+            required />
+          <button type="submit" class="btn btn--maroon btn--shine newsletter-form__btn">SUBSCRIBE</button>
+        </form>
+        <p class="newsletter-form__status" id="newsletter-status" role="status" aria-live="polite"></p>
+      </div>
+    </div>
+
+    <!-- Footer Bottom Bar -->
+    <div class="site-footer__bottom">
+      <div class="container site-footer__bottom-inner">
+        <div class="site-footer__credits">
+          <p class="site-footer__copy">
+            &copy; 2026 Noolu Boutique – Ethnic Luxury. All rights reserved.
+          </p>
+          <p class="site-footer__powered">
+            Powered by <strong>Ozmo Innovations</strong>
+          </p>
+        </div>
+        <div class="payment-badges" aria-label="Accepted payment methods">
+          <span class="payment-badge">UPI</span>
+          <span class="payment-badge">VISA</span>
+          <span class="payment-badge">MASTERCARD</span>
+          <span class="payment-badge">RUPAY</span>
+          <span class="payment-badge">COD</span>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ======================================================================
+       MINIMAL VANILLA JAVASCRIPT
+       Scroll Reveal, Sticky Header, Mobile Drawer, Tabs, Quick Add, Wishlist
+       ====================================================================== -->
+  <script>
+    (function () {
+      // 1. Sticky header shadow on scroll
+      const header = document.getElementById('site-header');
+      const onScroll = () => {
+        header.classList.toggle('is-scrolled', window.scrollY > 12);
+      };
+      window.addEventListener('scroll', onScroll, { passive: true });
+      onScroll();
+
+      // 2. Scroll reveal animations via IntersectionObserver
+      const revealEls = document.querySelectorAll('.reveal');
+      if ('IntersectionObserver' in window) {
+        const observer = new IntersectionObserver(
+          (entries, obs) => {
+            entries.forEach((entry) => {
+              if (entry.isIntersecting) {
+                entry.target.classList.add('is-visible');
+                obs.unobserve(entry.target);
+              }
+            });
+          },
+          { threshold: 0.12, rootMargin: '0px 0px -30px 0px' }
+        );
+        revealEls.forEach((el) => observer.observe(el));
+      } else {
+        revealEls.forEach((el) => el.classList.add('is-visible'));
+      }
+
+      // 3. Mobile menu drawer
+      const menuBtn = document.getElementById('menu-toggle');
+      const drawer = document.getElementById('mobile-drawer');
+      const drawerClose = document.getElementById('drawer-close');
+      const drawerBackdrop = document.getElementById('drawer-backdrop');
+      const drawerLinks = drawer.querySelectorAll('.mobile-drawer__link');
+
+      const setDrawerState = (open) => {
+        drawer.classList.toggle('is-open', open);
+        drawer.setAttribute('aria-hidden', String(!open));
+        menuBtn.setAttribute('aria-expanded', String(open));
+        document.body.style.overflow = open ? 'hidden' : '';
+        if (open) {
+          drawerClose.focus();
+        } else {
+          menuBtn.focus();
+        }
+      };
+
+      menuBtn.addEventListener('click', () => setDrawerState(true));
+      drawerClose.addEventListener('click', () => setDrawerState(false));
+      drawerBackdrop.addEventListener('click', () => setDrawerState(false));
+      drawerLinks.forEach((link) => {
+        link.addEventListener('click', () => setDrawerState(false));
+      });
+      document.addEventListener('keydown', (e) => {
+        if (e.key === 'Escape' && drawer.classList.contains('is-open')) {
+          setDrawerState(false);
+        }
+      });
+
+      // 4. Search bar toggle
+      const searchToggle = document.getElementById('search-toggle');
+      const searchBar = document.getElementById('header-search-bar');
+      const searchInput = document.getElementById('boutique-search');
+
+      searchToggle.addEventListener('click', () => {
+        const isHidden = searchBar.hasAttribute('hidden');
+        if (isHidden) {
+          searchBar.removeAttribute('hidden');
+          searchToggle.setAttribute('aria-expanded', 'true');
+          searchInput.focus();
+        } else {
+          searchBar.setAttribute('hidden', '');
+          searchToggle.setAttribute('aria-expanded', 'false');
+        }
+      });
+
+      // 5. Collection tab switching with smooth re-animation
+      const tabButtons = document.querySelectorAll('.tab-pill[data-tab]');
+      const tabPanels = document.querySelectorAll('[data-tab-panel]');
+
+      tabButtons.forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const target = btn.getAttribute('data-tab');
+
+          tabButtons.forEach((b) => {
+            const active = b === btn;
+            b.classList.toggle('tab-pill--active', active);
+            b.setAttribute('aria-selected', String(active));
+          });
+
+          tabPanels.forEach((panel) => {
+            if (panel.getAttribute('data-tab-panel') === target) {
+              panel.removeAttribute('hidden');
+              panel.classList.remove('is-switching');
+              void panel.offsetWidth;
+              panel.classList.add('is-switching');
+            } else {
+              panel.setAttribute('hidden', '');
+            }
+          });
+        });
+      });
+
+      // 6. Toast helper & Cart / Wishlist micro-interactions
+      const toastEl = document.getElementById('boutique-toast');
+      const cartBadge = document.getElementById('cart-count');
+      let toastTimer;
+
+      const showToast = (msg) => {
+        toastEl.textContent = msg;
+        toastEl.classList.add('is-visible');
+        toastEl.setAttribute('aria-hidden', 'false');
+        clearTimeout(toastTimer);
+        toastTimer = setTimeout(() => {
+          toastEl.classList.remove('is-visible');
+          toastEl.setAttribute('aria-hidden', 'true');
+        }, 2600);
+      };
+
+      const bumpCart = (qty) => {
+        const current = parseInt(cartBadge.textContent, 10) || 0;
+        cartBadge.textContent = String(current + qty);
+        cartBadge.classList.remove('is-bumping');
+        void cartBadge.offsetWidth;
+        cartBadge.classList.add('is-bumping');
+      };
+
+      document.querySelectorAll('.product-card__quick-add').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const name = btn.getAttribute('data-product') || 'Item';
+          bumpCart(1);
+          showToast(name + ' added to your Noolu Boutique bag.');
+        });
+      });
+
+      const bundleBtn = document.getElementById('add-bundle-btn');
+      if (bundleBtn) {
+        bundleBtn.addEventListener('click', () => {
+          bumpCart(4);
+          showToast('4-piece curated look added to your bag (Save ₹597).');
+        });
+      }
+
+      document.querySelectorAll('.product-card__wishlist').forEach((heartBtn) => {
+        heartBtn.addEventListener('click', () => {
+          const isPressed = heartBtn.getAttribute('aria-pressed') === 'true';
+          heartBtn.setAttribute('aria-pressed', String(!isPressed));
+          heartBtn.classList.toggle('is-active', !isPressed);
+          if (!isPressed) {
+            showToast('Saved to your Noolu Boutique wishlist.');
+          }
+        });
+      });
+
+      // 7. Newsletter feedback
+      const newsletterForm = document.getElementById('newsletter-form');
+      const newsletterEmail = document.getElementById('newsletter-email');
+      const newsletterStatus = document.getElementById('newsletter-status');
+      newsletterForm.addEventListener('submit', () => {
+        if (newsletterEmail.value.trim()) {
+          newsletterStatus.textContent = 'Welcome to Noolu Circle. Thank you for subscribing.';
+          newsletterEmail.value = '';
+        }
+      });
+    })();
+  </script>
+</body>
+
+</html>
